@@ -48,9 +48,9 @@ function Home() {
                     <a href="#contact">Contact</a>
                 </nav>
 
-                <a href="#products" className="nav-button">
+                {/* <a href="#products" className="nav-button">
                     Shop Now <span>↗</span>
-                </a>
+                </a> */}
             </header>
 
             {/* HERO */}
