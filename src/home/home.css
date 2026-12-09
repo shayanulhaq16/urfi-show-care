@@ -1023,3 +1023,16 @@ body {
   }
 }
 
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.logo img {
+  width: 55px;
+  height: 45px;
+  object-fit: contain;
+}
