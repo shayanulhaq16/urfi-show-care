@@ -1,0 +1,7 @@
+
+
+pages:
+Home
+Products
+Product details
+contact us
