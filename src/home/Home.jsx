@@ -1,4 +1,4 @@
-
+import { Link } from "react-router";
 import "./home.css";
 
 const products = [
@@ -43,7 +43,7 @@ function Home() {
                 </a>
                 <nav>
                     <a className="active" href="#home">Home</a>
-                    <a href="#products">Products</a>
+                    <Link to={"/products"}>Products</Link>
                 </nav>
 
                 {/* <a href="#products" className="nav-button">
