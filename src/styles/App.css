@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+:root {
+  --brown: #704832;
+  --brown-light: #a17a5e;
+  --black: #191613;
+  --white: #ffffff;
+  --cream: #f6f2ed;
+  --border: #e5ddd4;
+  --muted: #817970;
+}

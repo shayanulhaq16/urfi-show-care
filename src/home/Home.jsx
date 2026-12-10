@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import "./home.css";
+import "../styles/Home.css";
 
 const products = [
     {
@@ -35,21 +35,6 @@ function Home() {
     return (
         <div className="website">
 
-            {/* NAVBAR */}
-            <header className="navbar">
-                <a href="#home" className="logo">
-                    <img src="/logo.png" alt="Urfi Shoe" />
-                    Urfi
-                </a>
-                <nav>
-                    <a className="active" href="#home">Home</a>
-                    <Link to={"/products"}>Products</Link>
-                </nav>
-
-                {/* <a href="#products" className="nav-button">
-                    Shop Now <span>↗</span>
-                </a> */}
-            </header>
 
             {/* HERO */}
             <main>
