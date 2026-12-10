@@ -1,5 +1,5 @@
 import React from 'react'
-import { Link } from 'react-router'
+import { NavLink } from 'react-router'
 import "../styles/Navbar.css"
 
 const Navbar = () => {
@@ -12,8 +12,8 @@ const Navbar = () => {
                     Urfi
                 </a>
                 <nav>
-                    <Link className="active" to={"../"}>Home</Link>
-                    <Link to={"/products"}>Products</Link>
+                    <NavLink to="/">Home</NavLink>
+                    <NavLink to="/products">Products</NavLink>
                 </nav>
             </header>
         </div>
