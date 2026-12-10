@@ -61,7 +61,12 @@ function Home() {
                             <a href="#products" className="primary-button">
                                 Explore Products <span>→</span>
                             </a>
-                            <a href="#contact" className="text-button">
+                            <a
+                                href="https://wa.me/923131070322"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="text-button"
+                            >
                                 Contact Us
                             </a>
                         </div>
@@ -74,7 +79,7 @@ function Home() {
 
                     <div className="hero-visual">
                         <img
-                            src="https://images.unsplash.com/photo-1614252369475-5315f2e1a9c4?w=1200"
+                            src="/hero.png" // is ko lazzmi badalna ha
                             alt="Premium leather footwear"
                         />
                         <div className="visual-caption">
@@ -144,83 +149,7 @@ function Home() {
                     </div>
                 </section>
 
-                {/* CONTACT */}
-                <section className="contact-section" id="contact">
-                    <div className="contact-content">
-                        <div className="eyebrow">
-                            <span></span>
-                            GET IN TOUCH
-                        </div>
 
-                        <h2>
-                            We're Here
-                            <br />
-                            <span>To Help.</span>
-                        </h2>
-
-                        <p>
-                            Have questions about our products?
-                            Get in touch with us. We'd love to hear from you.
-                        </p>
-
-                        <div className="contact-details">
-                            <div>
-                                <span>EMAIL</span>
-                                <a href="mailto:hello@showcare.com">
-                                    hello@showcare.com
-                                </a>
-                            </div>
-
-                            <div>
-                                <span>PHONE</span>
-                                <a href="tel:+923001234567">
-                                    +92 300 1234567
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <form className="contact-form" onSubmit={(e) => e.preventDefault()}>
-                        <h3>Send us a message</h3>
-                        <p>Fill in the details below and we'll be in touch.</p>
-
-                        <div className="form-row">
-                            <div className="form-group">
-                                <label htmlFor="name">Your Name</label>
-                                <input
-                                    id="name"
-                                    type="text"
-                                    placeholder="Enter your name"
-                                    required
-                                />
-                            </div>
-
-                            <div className="form-group">
-                                <label htmlFor="email">Your Email</label>
-                                <input
-                                    id="email"
-                                    type="email"
-                                    placeholder="Enter your email"
-                                    required
-                                />
-                            </div>
-                        </div>
-
-                        <div className="form-group">
-                            <label htmlFor="message">Your Message</label>
-                            <textarea
-                                id="message"
-                                rows="5"
-                                placeholder="How can we help you?"
-                                required
-                            ></textarea>
-                        </div>
-
-                        <button type="submit">
-                            Send Message <span>→</span>
-                        </button>
-                    </form>
-                </section>
             </main>
 
         </div>
