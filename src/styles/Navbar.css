@@ -83,7 +83,7 @@
   .navbar {
     height: auto;
     padding: 18px 5%;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     gap: 20px;
   }
 
