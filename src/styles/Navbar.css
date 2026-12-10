@@ -51,11 +51,24 @@
   font-weight: 600;
   color: #514a44;
   text-decoration: none;
+   position: relative;
   padding: 10px 0;
 }
 
-.navbar nav a.active {
-  border-bottom: 2px solid var(--brown);
+.navbar nav a::after {
+  content: "";
+  position: absolute;
+  bottom: 2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--brown);
+  transition: width 0.3s ease;
+}
+
+.navbar nav a:hover::after,
+.navbar nav a.active::after {
+  width: 100%;
 }
 
 /* TABLET */
