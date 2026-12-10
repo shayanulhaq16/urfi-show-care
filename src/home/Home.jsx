@@ -41,11 +41,9 @@ function Home() {
                     <img src="/logo.png" alt="Urfi Shoe" />
                     Urfi
                 </a>
-
                 <nav>
                     <a className="active" href="#home">Home</a>
                     <a href="#products">Products</a>
-                    <a href="#contact">Contact</a>
                 </nav>
 
                 {/* <a href="#products" className="nav-button">
