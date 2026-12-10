@@ -1,3 +1,5 @@
+/* Main stylesheet: all sections except footer */
+
 * {
   margin: 0;
   padding: 0;
@@ -474,65 +476,6 @@ button, input, textarea {
   margin-left: 10px;
 }
 
-/* FOOTER */
-
-.footer {
-  padding: 35px 7% 20px;
-  background: #211d19;
-  color: var(--white);
-  border-top: 1px solid #51473f;
-}
-
-.footer-main {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-bottom: 30px;
-}
-
-.footer-logo {
-  color: var(--white);
-}
-
-.footer-main > p {
-  color: #c1bbb5;
-  font-family: 'Playfair Display', serif;
-  font-size: 15px;
-}
-
-.footer-links {
-  display: flex;
-  gap: 25px;
-}
-
-.footer-links a {
-  font-size: 11px;
-  color: #d1c9c1;
-  transition: color .2s;
-}
-
-.footer-links a:hover {
-  color: #b38a6b;
-}
-
-.footer-bottom {
-  padding-top: 20px;
-  border-top: 1px solid #51473f;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.footer-bottom p,
-.footer-bottom a {
-  font-size: 10px;
-  color: #bdb5ad;
-}
-
-.footer-bottom a {
-  letter-spacing: 1px;
-}
-
 /* TABLET */
 
 @media (max-width: 950px) {
@@ -561,11 +504,6 @@ button, input, textarea {
   .contact-section {
     padding: 75px 5%;
     gap: 35px;
-  }
-
-  .footer {
-    padding-left: 5%;
-    padding-right: 5%;
   }
 
 }
@@ -636,12 +574,6 @@ button, input, textarea {
     gap: 40px;
   }
 
-  .footer-main {
-    flex-direction: column;
-    gap: 22px;
-    text-align: center;
-  }
-
 }
 
 /* SMALL MOBILE */
@@ -694,16 +626,6 @@ button, input, textarea {
   .contact-details {
     flex-direction: column;
     gap: 25px;
-  }
-
-  .footer-links {
-    gap: 17px;
-  }
-
-  .footer-bottom {
-    flex-direction: column;
-    gap: 15px;
-    text-align: center;
   }
 
 }
@@ -843,21 +765,6 @@ body {
 
 .contact-form button {
   font-size: 14px;
-}
-
-/* Footer */
-
-.footer-main > p {
-  font-size: 16px;
-}
-
-.footer-links a {
-  font-size: 13px;
-}
-
-.footer-bottom p,
-.footer-bottom a {
-  font-size: 12px;
 }
 
 /* Mobile typography */

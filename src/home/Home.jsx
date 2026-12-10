@@ -223,29 +223,6 @@ function Home() {
                 </section>
             </main>
 
-            {/* FOOTER */}
-            <footer className="footer">
-                <div className="footer-main">
-                    <a href="#home" className="logo footer-logo">
-                        <span className="logo-icon">S</span>
-                        Show<span>Care</span>
-                    </a>
-
-                    <p>Care for your shoes. Respect every step.</p>
-
-                    <div className="footer-links">
-                        <a href="#home">Home</a>
-                        <a href="#products">Products</a>
-                        <a href="#contact">Contact</a>
-                    </div>
-                </div>
-
-                <div className="footer-bottom">
-                    <p>© 2026 ShowCare. All rights reserved.</p>
-                    <a href="#home">BACK TO TOP ↑</a>
-                </div>
-            </footer>
-
         </div>
     );
 }
